@@ -31,7 +31,7 @@ class SongTile extends StatelessWidget {
             style: TextStyle(color: Colors.amber),
           ),
           leading: CircleAvatar(
-            backgroundImage: NetworkImage(song.imageUrl),
+            backgroundImage: NetworkImage(song.imageUrl.toString()),
           )
         ),
       ),

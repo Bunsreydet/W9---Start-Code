@@ -3,7 +3,7 @@ class Song {
   final String title;
   final String artistId;
   final Duration duration;
-  final String imageUrl;
+  final Uri imageUrl;
 
   Song({
     required this.id,
